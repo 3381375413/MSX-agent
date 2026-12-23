@@ -1,0 +1,15 @@
+/out/
+/runs/
+/vendor/
+/.venv/
+/.env*
+__pycache__/
+*.pyc
+*.log
+*.rpt
+*.bin
+*.[iI][nN][pP]
+*.[mM][sS][xX]
+*.exe
+*.dll
+*.zip
